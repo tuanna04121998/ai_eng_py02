@@ -129,7 +129,7 @@ class Library:
         try:
             with open(ten_file, "r", encoding="utf-8") as f:
                 ds_dict = json.load(f)
-        except FileNotFoundError: 
+        except (FileNotFoundError, json.JSONDecodeError) : 
             return
 
         for d in ds_dict: 
