@@ -1,0 +1,16 @@
+[
+  {
+    "ma_sach": "S01",
+    "ten_sach": "Dế Mèn",
+    "tac_gia": "Tô Hoài",
+    "nam": 1941,
+    "trang_thai": true
+  },
+  {
+    "ma_sach": "S02",
+    "ten_sach": "Số Đỏ",
+    "tac_gia": "Vũ Trọng Phụng",
+    "nam": 1936,
+    "trang_thai": false
+  }
+]
